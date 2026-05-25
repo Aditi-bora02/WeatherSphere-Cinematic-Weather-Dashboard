@@ -1,0 +1,175 @@
+:root {
+  --text: #ffffff;
+
+  --bg: #081120;
+
+  --border: rgba(255, 255, 255, 0.08);
+
+  --accent: #3b82f6;
+
+  --glass: rgba(255, 255, 255, 0.08);
+
+  --shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
+
+  --sans: "Poppins", system-ui, sans-serif;
+
+  font-family: var(--sans);
+
+  color: var(--text);
+
+  background: var(--bg);
+
+  font-synthesis: none;
+
+  text-rendering: optimizeLegibility;
+
+  -webkit-font-smoothing: antialiased;
+
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* RESET */
+
+* {
+  margin: 0;
+  padding: 0;
+
+  box-sizing: border-box;
+}
+
+/* HTML + BODY */
+
+html,
+body {
+  width: 100%;
+  min-height: 100vh;
+
+  overflow-x: hidden;
+
+  background: #081120;
+
+  scroll-behavior: smooth;
+}
+
+/* ROOT */
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+
+  position: relative;
+
+  display: flex;
+  flex-direction: column;
+}
+
+/* TYPOGRAPHY */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  color: white;
+
+  font-weight: 600;
+
+  letter-spacing: 0.4px;
+}
+
+p {
+  color: rgba(255, 255, 255, 0.85);
+
+  line-height: 1.5;
+}
+
+/* LINKS */
+
+a {
+  text-decoration: none;
+
+  color: inherit;
+}
+
+/* BUTTONS + INPUTS */
+
+button,
+input,
+textarea {
+  font-family: inherit;
+}
+
+button {
+  border: none;
+
+  outline: none;
+
+  cursor: pointer;
+}
+
+/* IMAGES */
+
+img {
+  max-width: 100%;
+
+  display: block;
+}
+
+/* VIDEO */
+
+video {
+  max-width: 100%;
+}
+
+/* GLASS EFFECT HELPERS */
+
+.glass {
+  background: rgba(255, 255, 255, 0.08);
+
+  backdrop-filter: blur(14px);
+
+  -webkit-backdrop-filter: blur(14px);
+
+  border: 1px solid rgba(255, 255, 255, 0.08);
+
+  box-shadow: var(--shadow);
+}
+
+/* SCROLLBAR */
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.2);
+
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.35);
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+/* SELECTION */
+
+::selection {
+  background: #3b82f6;
+
+  color: white;
+}
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+  html,
+  body {
+    font-size: 14px;
+  }
+}
