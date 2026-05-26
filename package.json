@@ -1,7 +1,7 @@
 {
   "name": "weather-app",
-  "homepage": "https://Aditi-bora02.github.io/WeatherSphere-Cinematic-Weather-Dashboard",
   "private": true,
+  "homepage": "https://Aditi-bora02.github.io/WeatherSphere-Cinematic-Weather-Dashboard",
   "version": "0.0.0",
   "type": "module",
   "scripts": {
@@ -9,7 +9,7 @@
     "build": "vite build",
     "lint": "eslint .",
     "preview": "vite preview",
-    "predeeploy": "npm run build",
+    "predeploy": "npm run build",
     "deploy": "gh-pages -d dist"
   },
   "dependencies": {
